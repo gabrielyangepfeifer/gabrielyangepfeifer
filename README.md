@@ -2,7 +2,7 @@
 
 Self-taught developer. I build small tools that use AI models, trading and data experiments in Python, and my own Linux desktop setup.
 
-**Languages:** Python, JavaScript, HTML/CSS · **Also:** Linux (Arch, Hyprland), Git, pytest, GitHub Actions · **Speaks:** English, German
+**Languages:** Python, JavaScript, HTML/CSS · **Also:** Linux (Arch, Hyprland), Git, pytest, GitHub Actions · **Speaks:** English, German, French
 
 ## Projects
 
